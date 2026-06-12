@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÉPOQUE — Maison d’horlogerie d’exception, Paris</title>
+  <meta name="description" content="ÉPOQUE réunit montres vintage et contemporaines des plus grandes maisons — Patek Philippe, Rolex, Audemars Piguet, Cartier. Chaque pièce est authentifiée, documentée, racontée.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Spline+Sans+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23191613'/><text x='16' y='22' font-family='Georgia' font-size='18' fill='%23B49A6E' text-anchor='middle'>É</text></svg>">
+</head>
+<body>
+
+  <!-- Préchargeur -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__word">
+      <span>É</span><span>P</span><span>O</span><span>Q</span><span>U</span><span>E</span>
+    </div>
+    <p class="preloader__sub">Maison d’horlogerie — Paris</p>
+  </div>
+
+  <!-- Grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- En-tête -->
+  <header class="site-header" id="siteHeader">
+    <a class="site-header__brand" href="#haut">ÉPOQUE</a>
+    <nav class="site-header__nav" aria-label="Navigation principale">
+      <a href="#collections">Collections</a>
+      <a href="#galerie">La Galerie</a>
+      <a href="#maison">La Maison</a>
+    </nav>
+    <button class="site-header__cart" id="cartToggle" aria-haspopup="dialog" aria-controls="cartDrawer">
+      <span class="site-header__cart-label">Écrin</span>
+      <span class="site-header__cart-count" id="cartCount" hidden>0</span>
+    </button>
+  </header>
+
+  <main id="haut">
+
+    <!-- Héro -->
+    <section class="hero" aria-label="Introduction">
+      <p class="hero__eyebrow reveal">Maison d’horlogerie — Paris · Genève</p>
+      <h1 class="hero__title">
+        <span class="hero__line"><span>Le temps,</span></span>
+        <span class="hero__line hero__line--indent"><span>choisi</span></span>
+        <span class="hero__line hero__line--italic"><span>pièce par pièce.</span></span>
+      </h1>
+      <div class="hero__media">
+        <figure class="hero__figure">
+          <span class="hero__crop"><img src="assets/img/hero.jpg" alt="Chronographe à cadran vert posé sur un établi de bois, lumière chaude" loading="eager"></span>
+          <figcaption class="hero__caption mono">N° 014 — Chronographe, vue d’atelier</figcaption>
+        </figure>
+      </div>
+      <p class="hero__intro reveal">
+        ÉPOQUE réunit des montres d’exception, vintage et contemporaines,
+        des plus grandes maisons. Chaque pièce est authentifiée, documentée,
+        racontée — puis confiée à celui ou celle qui saura l’attendre.
+      </p>
+      <div class="hero__scroll mono" aria-hidden="true">Faire défiler<span class="hero__scroll-line"></span></div>
+    </section>
+
+    <!-- Marquee maisons -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>Patek Philippe</span><i>·</i><span>Rolex</span><i>·</i><span>Audemars Piguet</span><i>·</i>
+        <span>Cartier</span><i>·</i><span>Jaeger-LeCoultre</span><i>·</i>
+        <span>Omega</span><i>·</i><span>Zenith</span><i>·</i><span>Tudor</span><i>·</i><span>Grand Seiko</span><i>·</i>
+      </div>
+    </div>
+
+    <!-- Manifeste -->
+    <section class="manifesto" aria-label="Manifeste">
+      <p class="manifesto__index mono reveal">01 — Manifeste</p>
+      <h2 class="manifesto__text split-lines">
+        Nous ne vendons pas des montres. Nous transmettons des objets qui ont
+        survécu à leurs premiers propriétaires — et qui survivront aux suivants.
+      </h2>
+      <div class="manifesto__cols">
+        <p class="reveal">Chaque pièce entrant dans notre galerie est démontée, examinée et authentifiée par nos horlogers. Son histoire est vérifiée aux archives des manufactures.</p>
+        <p class="reveal">Nous refusons davantage de montres que nous n’en acceptons. Un cadran restauré, une carrure surpolie, un mouvement remplacé : autant de raisons de dire non.</p>
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="collections" id="collections" aria-label="Collections">
+      <header class="section-head">
+        <p class="section-head__index mono reveal">02 — Collections</p>
+        <h2 class="section-head__title split-lines">Trois manières d’aimer l’heure</h2>
+      </header>
+      <div class="collections__list" id="collectionsList"><!-- injecté --></div>
+    </section>
+
+    <!-- Galerie / catalogue -->
+    <section class="gallery" id="galerie" aria-label="La Galerie">
+      <header class="section-head">
+        <p class="section-head__index mono reveal">03 — La Galerie</p>
+        <h2 class="section-head__title split-lines">Pièces actuellement proposées</h2>
+      </header>
+      <div class="gallery__filters" role="group" aria-label="Filtrer les pièces">
+        <button class="filter-btn is-active" data-filter="toutes">Toutes</button>
+        <button class="filter-btn" data-filter="vintage">Vintage</button>
+        <button class="filter-btn" data-filter="contemporaine">Contemporaines</button>
+        <span class="gallery__count mono" id="galleryCount"></span>
+      </div>
+      <div class="gallery__grid" id="galleryGrid"><!-- injecté --></div>
+    </section>
+
+    <!-- La Maison (section sombre) -->
+    <section class="maison" id="maison" aria-label="La Maison">
+      <div class="maison__inner">
+        <p class="maison__index mono reveal">04 — La Maison</p>
+        <h2 class="maison__title split-lines">Une galerie, pas une boutique</h2>
+        <div class="maison__body">
+          <figure class="maison__figure">
+            <img src="assets/img/vintage-hero.jpg" alt="Mouvement de montre en cours de révision, vue macro des rouages" loading="lazy">
+          </figure>
+          <div class="maison__text">
+            <p class="reveal">Fondée par deux collectionneurs, ÉPOQUE est née d’une frustration : trop de belles montres circulent sans histoire, sans contexte, sans soin. Nous avons voulu un lieu où chaque pièce serait traitée comme une œuvre — examinée, racontée, garantie.</p>
+            <p class="reveal">Notre atelier partenaire, installé à Genève, assure les révisions selon les tolérances des manufactures. Chaque montre vendue part avec son dossier : photographies d’atelier, mesures de marche, provenance.</p>
+            <ul class="maison__facts mono">
+              <li class="reveal"><strong>Authentification</strong> — démontage complet &amp; archives des manufactures</li>
+              <li class="reveal"><strong>Garantie</strong> — 24 mois, mécanique &amp; authenticité</li>
+              <li class="reveal"><strong>Remise en main propre</strong> — Paris, Genève, Bruxelles</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rendez-vous -->
+    <section class="rdv" aria-label="Prendre rendez-vous">
+      <p class="rdv__kicker mono reveal">05 — Sur rendez-vous</p>
+      <h2 class="rdv__title split-lines" data-no-split>La galerie vous reçoit, <em>rue de Penthièvre.</em></h2>
+      <a class="rdv__cta" href="mailto:galerie@epoque.example">Demander un entretien<span class="rdv__cta-line"></span></a>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <p class="site-footer__word" aria-hidden="true">ÉPOQUE</p>
+    <div class="site-footer__cols">
+      <div>
+        <p class="site-footer__label mono">Galerie</p>
+        <p>12, rue de Penthièvre<br>75008 Paris</p>
+      </div>
+      <div>
+        <p class="site-footer__label mono">Contact</p>
+        <p>galerie@epoque.example<br>+33 1 00 00 00 00</p>
+      </div>
+      <div>
+        <p class="site-footer__label mono">Mentions</p>
+        <p>Site de démonstration.<br>Photographies : Unsplash.</p>
+      </div>
+    </div>
+    <p class="site-footer__line mono">© MMXXVI ÉPOQUE — Toute heure est la bonne.</p>
+  </footer>
+
+  <!-- Fiche produit (panneau) -->
+  <div class="product-panel" id="productPanel" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden>
+    <div class="product-panel__backdrop" data-close-panel></div>
+    <article class="product-panel__sheet">
+      <button class="product-panel__close" data-close-panel aria-label="Fermer la fiche">Fermer ✕</button>
+      <div class="product-panel__media">
+        <img id="panelImage" src="" alt="">
+        <img id="panelAltImage" src="" alt="" loading="lazy">
+      </div>
+      <div class="product-panel__content">
+        <p class="product-panel__brand mono" id="panelBrand"></p>
+        <h3 class="product-panel__title" id="panelTitle"></h3>
+        <p class="product-panel__headline" id="panelHeadline"></p>
+        <p class="product-panel__desc" id="panelDesc"></p>
+        <dl class="product-panel__specs" id="panelSpecs"></dl>
+        <p class="product-panel__provenance" id="panelProvenance"></p>
+        <div class="product-panel__buy">
+          <p class="product-panel__price mono" id="panelPrice"></p>
+          <button class="btn-acquire" id="panelAcquire">Acquérir cette pièce</button>
+          <a class="btn-ghost" href="mailto:galerie@epoque.example">Poser une question</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- Écrin (panier) -->
+  <div class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="cart-drawer__backdrop" data-close-cart></div>
+    <aside class="cart-drawer__sheet">
+      <header class="cart-drawer__head">
+        <h3 id="cartTitle">Votre écrin</h3>
+        <button class="cart-drawer__close" data-close-cart aria-label="Fermer l’écrin">✕</button>
+      </header>
+      <div class="cart-drawer__items" id="cartItems"></div>
+      <footer class="cart-drawer__foot" id="cartFoot">
+        <div class="cart-drawer__total">
+          <span class="mono">Total</span>
+          <span class="mono" id="cartTotal">—</span>
+        </div>
+        <p class="cart-drawer__note">Remise en main propre ou transport assuré inclus. Notre conservateur vous contacte pour finaliser l’acquisition.</p>
+        <button class="btn-acquire btn-acquire--full" id="checkoutBtn">Demander l’acquisition</button>
+      </footer>
+      <div class="cart-drawer__confirm" id="cartConfirm" hidden>
+        <p class="cart-drawer__confirm-title">C’est noté.</p>
+        <p>Votre demande d’acquisition a bien été transmise. Notre conservateur vous écrira sous vingt-quatre heures pour convenir des modalités. <em>(Démonstration — aucune transaction réelle.)</em></p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"
+          integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt"
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+          integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d"
+          crossorigin="anonymous"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
